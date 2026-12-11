@@ -22,7 +22,7 @@
 	The JDK 21 that runs the Gradle build.
 
 .EXAMPLE
-	.\build-and-deploy.ps1 -Device 192.168.1.50:5555
+	.\build-and-deploy.ps1 -Device 192.168.1.30:5555
 #>
 param(
 	[Parameter(Mandatory)][string]$Device,
